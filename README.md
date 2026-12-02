@@ -1,2 +1,12 @@
-# minecraft-logs-bot
-Minecraft Bedrock Discord Logs
+
+{
+  "name": "minecraft-logs-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
